@@ -22,3 +22,4 @@
 - [8. Security](08-Security)
 - [9. Harness and delivery](09-Harness-and-delivery)
 - [10. Leading the change](10-Leading-the-change)
+- [11. AI transformation](11-AI-transformation)

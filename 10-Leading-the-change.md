@@ -71,4 +71,4 @@ Shared, reviewed skills turn individual habits into team process.
 
 
 
-Previous stage: [Harness and delivery](09-Harness-and-delivery).
+Previous stage: [Harness and delivery](09-Harness-and-delivery). Next stage: [AI transformation](11-AI-transformation).

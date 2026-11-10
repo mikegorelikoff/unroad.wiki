@@ -1,9 +1,9 @@
 # Curriculum
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/mikegorelikoff/unroad/raw/main/assets/wiki/curriculum-map-dark.svg"><img src="https://github.com/mikegorelikoff/unroad/raw/main/assets/wiki/curriculum-map-light.svg" alt="The curriculum: ten stages in order, 01 Foundations (4 topics); 02 Prompting and context (4 topics); 03 Agent setup (6 topics); 04 Specs before code (6 topics); 05 BMAD Method (5 topics); 06 The build loop (5 topics); 07 Quality (4 topics); 08 Security (3 topics); 09 Harness and delivery (4 topics); 10 Leading the change (8 topics). 49 topics in all, each at one of three levels: foundation, practitioner or expert; the map shows how many topics of each level every stage has." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/mikegorelikoff/unroad/raw/main/assets/wiki/curriculum-map-dark.svg"><img src="https://github.com/mikegorelikoff/unroad/raw/main/assets/wiki/curriculum-map-light.svg" alt="The curriculum: eleven stages in order, 01 Foundations (4 topics); 02 Prompting and context (4 topics); 03 Agent setup (6 topics); 04 Specs before code (6 topics); 05 BMAD Method (5 topics); 06 The build loop (5 topics); 07 Quality (4 topics); 08 Security (3 topics); 09 Harness and delivery (4 topics); 10 Leading the change (8 topics); 11 AI transformation (8 topics). 57 topics in all, each at one of three levels: foundation, practitioner or expert; the map shows how many topics of each level every stage has." width="100%"></picture></p>
 
 
-10 stages, 49 topics, about 79 hours. Levels: foundation (start here), practitioner (daily work with agents), expert (the harness and leading a team).
+11 stages, 57 topics, about 95 hours. Levels: foundation (start here), practitioner (daily work with agents), expert (the harness and leading a team).
 
 | # | Stage | Topics | Time |
 |---|---|---|---|
@@ -17,6 +17,7 @@
 | 8 | [Security](08-Security) | 3 | 5 h 5 min |
 | 9 | [Harness and delivery](09-Harness-and-delivery) | 4 | 5 h 50 min |
 | 10 | [Leading the change](10-Leading-the-change) | 8 | 14 h |
+| 11 | [AI transformation](11-AI-transformation) | 8 | 15 h 50 min |
 
 ## 1. [Foundations](01-Foundations)
 
@@ -96,3 +97,14 @@
 - Team AI policy · expert · 1 h 30 min: A one-page policy beats unwritten assumptions.
 - Measuring impact · expert · 1 h 45 min: Measure delivery flow and stability, not lines of generated code.
 - Team skill library · expert · 2 h: Shared, reviewed skills turn individual habits into team process.
+
+## 11. [AI transformation](11-AI-transformation)
+
+- From pilots to an operating model · expert · 2 h: Turn scattered experiments into a deliberate company strategy with clear bets, owners and stop rules.
+- The AI operating model · expert · 2 h: Decide who owns platforms, standards, enablement and risk so teams move fast without each reinventing the setup.
+- AI roles and how jobs change · practitioner · 1 h 45 min: Understand the new roles and how the work of developers, testers, product managers and leads shifts when agents do much of the typing.
+- How AI-native teams work · practitioner · 1 h 45 min: Learn the working patterns of teams built around agents: specs, harnesses, review, parallel work and ownership.
+- Scaling adoption across the company · expert · 2 h: Roll practices out in waves with champions, training paths and an internal community instead of a mandate.
+- Governance at scale · expert · 2 h: Run policy, risk, security review, procurement and compliance for agents across many teams without blocking delivery.
+- Measuring the value of AI · expert · 1 h 50 min: Show the business value of AI-assisted delivery with flow, quality, cost and capability measures, and avoid vanity metrics.
+- A 12-month transformation roadmap · expert · 2 h 30 min: Put it all together in a sequenced, owned, measurable roadmap with quarterly checkpoints.

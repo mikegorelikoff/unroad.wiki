@@ -28,4 +28,4 @@ Type `/ur-learn`. A topic has five steps and the mentor shows only the current o
 - Type `/ur-progress` once a week for a summary and a plan.
 - Type `/ur-gui` to see the whole roadmap in your browser.
 
-A good pace is two or three topics a week. The whole course is about 79 hours.
+A good pace is two or three topics a week. The whole course is about 95 hours.

@@ -18,7 +18,7 @@ unroad sends nothing anywhere. Your agent works as it always does, under your ag
 
 ### How long does it take?
 
-About 79 hours for everything, 45 to 120 minutes per topic. Two or three topics a week is a comfortable pace.
+About 95 hours for everything, 45 to 120 minutes per topic. Two or three topics a week is a comfortable pace.
 
 ### Can I use it with my team?
 
